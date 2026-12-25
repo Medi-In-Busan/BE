@@ -1,6 +1,6 @@
 name: Backend CI/CD
 
-# backend/ 변경분이 main에 들어갈 때만 돈다 — Android(:app) 변경은 이 워크플로우와 무관하다.
+# backend/ 변경분이 main에 들어갈 때만 돈다 — Android(:app) 변경은 이 워크플로우와 무관하다..
 # workflow_dispatch로 코드 변경 없이 재배포(예: EC2 .env만 바꿨을 때)도 수동으로 트리거할 수 있다.
 on:
   push:
